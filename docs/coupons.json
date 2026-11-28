@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T11:52:49.568Z",
-  "updated": "2026-11-28 19:52",
+  "generatedAt": "2026-11-28T19:57:28.222Z",
+  "updated": "2026-11-29 03:57",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -202,11 +202,31 @@
       },
       {
         "section": "美食外送丨外帶自取 優惠",
+        "scope": "王品指定鍋物品牌",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠免輸碼前往搶購",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "王品指定鍋物品牌滿 $599 折 $100 於 Uber Eats 購買全聯商品後獲得之跨品牌優惠券，數量有限、兌完為止"
+      },
+      {
+        "section": "美食外送丨外帶自取 優惠",
+        "scope": "王品指定鍋物品牌",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠免輸碼前往搶購",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "王品指定鍋物品牌滿 $599 折 $100 於 Uber Eats 購買全聯商品後獲得之跨品牌優惠券，數量有限、兌完為止"
+      },
+      {
+        "section": "美食外送丨外帶自取 優惠",
         "scope": "綁台新信用卡或簽帳金融卡",
         "period": "11/1 ~ 11/30",
-        "content": "台新瘋雙11複製優惠碼",
+        "content": "台新瘋雙11複製 優惠碼",
         "platform": "ubereats",
-        "code": "台新瘋雙11",
+        "code": null,
         "link": false,
         "discount": "輸入後抽選滿額優惠"
       },
@@ -214,9 +234,9 @@
         "section": "美食外送丨外帶自取 優惠",
         "scope": "台新新戶",
         "period": "~ 12/31",
-        "content": "TSIB複製 優惠碼",
+        "content": "TSIB複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "TSIB",
         "link": false,
         "discount": "台新銀行新戶綁卡 2 次 5 折優惠 單筆滿 $80 享 5 折、每次最高折 $200；輸入序號後 14 天內用完，總限量 20 萬組"
       },
@@ -334,9 +354,9 @@
         "section": "美食外送丨外帶自取 優惠",
         "scope": "指定用戶",
         "period": "~ 12/31",
-        "content": "省吃七餐複製優惠碼",
+        "content": "省吃七餐複製 優惠碼",
         "platform": "ubereats",
-        "code": "省吃七餐",
+        "code": null,
         "link": false,
         "discount": "滿 $100 享 免運優惠 可用７次"
       },
@@ -344,9 +364,9 @@
         "section": "美食外送丨外帶自取 優惠",
         "scope": "外送、自取",
         "period": "領取後期限14天",
-        "content": "中華電信十一月生快複製 優惠碼",
+        "content": "中華電信十一月生快複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "中華電信十一月生快",
         "link": false,
         "discount": "抽 滿額 優惠，最低四折"
       },
@@ -484,9 +504,9 @@
         "section": "區域限定與分眾專屬折價券（含青少年帳號）",
         "scope": "嘉義",
         "period": "2026/11/30",
-        "content": "嘉義免費複製優惠碼",
+        "content": "嘉義免費複製 優惠碼",
         "platform": "ubereats",
-        "code": "嘉義免費",
+        "code": null,
         "link": false,
         "discount": "滿 $149 享 $0 外送費和服務費 可用 4 次"
       },
@@ -494,9 +514,9 @@
         "section": "區域限定與分眾專屬折價券（含青少年帳號）",
         "scope": "屏東縣",
         "period": "2026/11/30",
-        "content": "十一狂五複製 優惠碼",
+        "content": "十一狂五複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "十一狂五",
         "link": false,
         "discount": "滿 $149 享 5 折，最高折抵 $80 可用 4 次"
       },
@@ -644,11 +664,31 @@
         "section": "區域限定與分眾專屬折價券（含青少年帳號）",
         "scope": "青少年用戶",
         "period": "2026/12/31",
-        "content": "青春享點複製優惠碼",
+        "content": "青春享點複製 優惠碼",
         "platform": "ubereats",
-        "code": "青春享點",
+        "code": null,
         "link": false,
         "discount": "滿 $99 享 4 折，最高折抵 $150 可用 2 次"
+      },
+      {
+        "section": "本月精選：生鮮雜貨與全聯折扣碼總整理",
+        "scope": "全聯",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠前往查看優惠",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "全聯火鍋專區滿 $699 折 $70 指定火鍋商品適用；專區另有指定湯底買一送一、生鮮 6 折起，以 App 專區顯示為準"
+      },
+      {
+        "section": "本月精選：生鮮雜貨與全聯折扣碼總整理",
+        "scope": "全聯首購用戶",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠前往查看優惠",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "全聯首購滿 $549 折 $100 訂購王品指定鍋物品牌且符合全聯首購資格者可獲得，限量 1,000 份、兌完為止"
       },
       {
         "section": "本月精選：生鮮雜貨與全聯折扣碼總整理",
@@ -734,11 +774,41 @@
         "section": "本月精選：生鮮雜貨與全聯折扣碼總整理",
         "scope": "生鮮雜貨首購",
         "period": "10/16 ~ 11/30",
-        "content": "嚕藥師150複製優惠碼",
+        "content": "嚕藥師150複製 優惠碼",
         "platform": "ubereats",
-        "code": "嚕藥師150",
+        "code": null,
         "link": false,
         "discount": "滿 $449 折抵 $150"
+      },
+      {
+        "section": "連鎖特選餐廳買一送一活動一覽",
+        "scope": "青花驕",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠免輸碼前往搶購",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "驕心涼拌酸辣粉套餐 買 1 送 1"
+      },
+      {
+        "section": "連鎖特選餐廳買一送一活動一覽",
+        "scope": "聚日式鍋物",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠免輸碼前往搶購",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "和風昆布雪花豬肉鍋 買 1 送 1"
+      },
+      {
+        "section": "連鎖特選餐廳買一送一活動一覽",
+        "scope": "石二鍋",
+        "period": "11/26 ~ 12/15",
+        "content": "查看優惠免輸碼前往搶購",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "招牌石頭鍋／原味涮涮鍋（指定低脂豬熟食款） 享 8 折"
       },
       {
         "section": "連鎖特選餐廳買一送一活動一覽",
@@ -1030,15 +1100,6 @@
       },
       {
         "section": "美食外送優惠碼整理｜11 月滿額現折、星巴克週二、外帶自取優惠",
-        "scope": "指定用戶",
-        "period": "11/24 ~ 11/27",
-        "content": "勳GOBACK複製優惠碼",
-        "platform": "foodpanda",
-        "code": "勳GOBACK",
-        "link": false
-      },
-      {
-        "section": "美食外送優惠碼整理｜11 月滿額現折、星巴克週二、外帶自取優惠",
         "scope": "外帶自取",
         "period": "11/1 ~ 11/30",
         "content": "天天取天天爽複製優惠碼",
@@ -1111,9 +1172,9 @@
         "section": "生鮮雜貨優惠碼整理｜11 月最新折扣、全聯週末優惠一次看",
         "scope": "統一超商",
         "period": "11/1 ~ 11/30",
-        "content": "1111複製 優惠碼",
+        "content": "1111複製優惠碼",
         "platform": "foodpanda",
-        "code": null,
+        "code": "1111",
         "link": false,
         "discount": "滿 $999 享 85 折 最高折抵 $180 可用2次"
       },
@@ -1121,9 +1182,9 @@
         "section": "生鮮雜貨優惠碼整理｜11 月最新折扣、全聯週末優惠一次看",
         "scope": "全家便利商店",
         "period": "11/1 ~ 11/30",
-        "content": "1111複製優惠碼",
+        "content": "1111複製 優惠碼",
         "platform": "foodpanda",
-        "code": "1111",
+        "code": null,
         "link": false,
         "discount": "滿 $999 享 85 折 最高折抵 $180 可用2次"
       },
@@ -1290,11 +1351,12 @@
       {
         "section": "學生、企業用戶優惠",
         "scope": "中信聯名卡卡友",
-        "period": "11/1－11/30",
+        "period": "至 12/31",
         "content": "前往下單前往下單",
         "platform": "foodpanda",
         "code": null,
-        "link": true
+        "link": true,
+        "discount": "中信聯名卡 平台最高 5% 胖達幣 單筆滿 $288 最高 5%；未滿 $288 最高 2%｜加碼部分每月上限 200 胖達幣"
       },
       {
         "section": "學生、企業用戶優惠",
