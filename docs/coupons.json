@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:14:10.395Z",
-  "updated": "2026-12-02 10:14",
+  "generatedAt": "2026-12-03T02:06:20.428Z",
+  "updated": "2026-12-03 10:06",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
