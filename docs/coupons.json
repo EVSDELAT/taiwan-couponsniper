@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:25:27.763Z",
-  "updated": "2026-12-06 15:25",
+  "generatedAt": "2026-12-06T17:50:40.253Z",
+  "updated": "2026-12-07 01:50",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -217,8 +217,7 @@
         "content": "週三好吃複製 優惠碼",
         "platform": "ubereats",
         "code": null,
-        "link": false,
-        "discount": "週三自取享 5 折 12 月每週三限定，外帶自取；門檻、折抵上限與領取方式以 App 顯示為準"
+        "link": false
       },
       {
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
@@ -227,8 +226,7 @@
         "content": "傳說補給到複製優惠碼",
         "platform": "ubereats",
         "code": "傳說補給到",
-        "link": false,
-        "discount": "輸入後抽最低 4 折"
+        "link": false
       },
       {
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
@@ -298,7 +296,7 @@
         "platform": "ubereats",
         "code": "玉山限定優惠",
         "link": false,
-        "discount": "抽滿額優惠，最低四折"
+        "discount": "抽滿額優惠，最低四折 抽滿額優惠，最低四折"
       },
       {
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
@@ -418,7 +416,7 @@
         "platform": "ubereats",
         "code": "十二要六",
         "link": false,
-        "discount": "滿 $149 享 5 折，最高折抵 $80 可用 4 次，美食外送／自取"
+        "discount": "滿 $149 享 6 折，最高折抵 $60 可用 2 次，美食外送／自取"
       },
       {
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
@@ -547,8 +545,7 @@
         "content": "十週年來優市複製優惠碼",
         "platform": "ubereats",
         "code": "十週年來優市",
-        "link": false,
-        "discount": "滿 $999 折 $110"
+        "link": false
       },
       {
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
@@ -557,8 +554,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "優市首購・滿 $399 折 $100 限首次訂購優市用戶，每帳戶可用 2 次；限收到序號之帳戶，轉發無效，序號以 App 通知為準"
+        "link": true
       },
       {
         "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
@@ -597,8 +593,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "熟成冷露／春芽綠茶（指定飲品） 買 1 送 1"
+        "link": true
       },
       {
         "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
@@ -607,8 +602,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "指定個人比薩／人氣副食 買 1 送 1"
+        "link": true
       },
       {
         "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
@@ -617,8 +611,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "冰紅茶／指定點心單品 買 1 送 1"
+        "link": true
       },
       {
         "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
@@ -627,8 +620,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "指定經典早午餐飲品／點心 買 1 送 1"
+        "link": true
       },
       {
         "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
@@ -637,8 +629,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "招牌小菜／指定麵食套餐 買 1 送 1"
+        "link": true
       },
       {
         "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
@@ -896,7 +887,7 @@
         "platform": "foodpanda",
         "code": "爽爽吃",
         "link": false,
-        "discount": "滿 $360 現折 $110 滿 $260 現折 $80 每人各限用 1 次｜每日數量有限，兌完為止"
+        "discount": "滿 $360 現折 $110 滿 $260 現折 $80 每人各限用 2 次｜每日數量有限，兌完為止"
       },
       {
         "section": "美食外送優惠碼整理｜12 月滿額現折、星巴克週二、外帶自取優惠",
@@ -1206,7 +1197,7 @@
         "platform": "foodpanda",
         "code": "pstsb27",
         "link": false,
-        "discount": "台新銀行新戶首購 美食／生鮮 3 折 美食外送滿 $99 享 3 折、最高折 $200；生鮮雜貨滿 $300 享 3 折、最高折 $250"
+        "discount": "台新銀行新戶首購 美食／生鮮 3 折 美食外送／外帶自取滿 $99 享 3 折、最高折 $200；生鮮雜貨滿 $300 享 3 折、最高折 $250"
       }
     ]
   }
