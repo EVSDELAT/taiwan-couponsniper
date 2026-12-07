@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:10:14.338Z",
-  "updated": "2026-12-07 08:10",
+  "generatedAt": "2026-12-07T07:59:34.356Z",
+  "updated": "2026-12-07 15:59",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -11,7 +11,7 @@
     "month": "2026 年 12 月",
     "coupons": [
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "2026/12/20",
         "content": "十歲啦複製優惠碼",
@@ -21,7 +21,17 @@
         "discount": "週週抽機票、iPhone 輸入序號（無須實際使用）後，於當週完成指定訂單任務（美食外送／外帶／生鮮雜貨訂單或 Uber 乘車行程）解鎖抽獎資格，每週最多累積 7 次機會；週週抽日本東京單人來回機票、iPhone 18 Pro Max（輪週）"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "scope": "全用戶",
+        "period": "12/07 ~ 12/13",
+        "content": "慶生開搶複製優惠碼",
+        "platform": "ubereats",
+        "code": "慶生開搶",
+        "link": false,
+        "discount": "最低 1 折起 週一早上 10:00 開搶｜數量有限，兌完為止"
+      },
+      {
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/20",
         "content": "UE十歲複製優惠碼",
@@ -31,7 +41,7 @@
         "discount": "滿 $399 享 85 折 最高折抵 $90 活動餐廳精選品項適用"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/20",
         "content": "UE慶生複製優惠碼",
@@ -41,7 +51,7 @@
         "discount": "滿 $399 享 8 折 最高折抵 $100 可用 2 次"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/20",
         "content": "UE生快複製優惠碼",
@@ -51,7 +61,7 @@
         "discount": "滿 $450 享 8 折 最高折抵 $100 可用 2 次"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/22",
         "content": "十歲吃49複製優惠碼",
@@ -61,7 +71,7 @@
         "discount": "滿 $699 折 $49"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/22",
         "content": "十歲吃79複製優惠碼",
@@ -71,7 +81,7 @@
         "discount": "滿 $699 折 $79"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/22",
         "content": "十歲吃99複製優惠碼",
@@ -112,13 +122,33 @@
       },
       {
         "section": "Uber Eats 會員優惠碼整理｜Uber One 專屬美食、生鮮與免費會籍",
+        "scope": "全聯",
+        "period": "12/04 ~ 12/13",
+        "content": "十歲買全聯複製優惠碼",
+        "platform": "ubereats",
+        "code": "十歲買全聯",
+        "link": false,
+        "discount": "全聯滿 $1,500 享 7 折 最高折 $500 限 Uber One 會員，每帳戶限用 1 次，需信用卡／簽帳金融卡支付；數量有限、兌完為止"
+      },
+      {
+        "section": "Uber Eats 會員優惠碼整理｜Uber One 專屬美食、生鮮與免費會籍",
         "scope": "指定生鮮雜貨商家",
         "period": "~ 12/13",
-        "content": "十歲來送禮複製 優惠碼",
+        "content": "十歲來送禮複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "十歲來送禮",
         "link": false,
-        "discount": "滿 $1,199 享 7 折 最高折 $400 需信用卡／簽帳金融卡支付"
+        "discount": "滿 $699 享 7 折 最高折 $300 限 Uber One 會員，需信用卡／簽帳金融卡支付"
+      },
+      {
+        "section": "Uber Eats 會員優惠碼整理｜Uber One 專屬美食、生鮮與免費會籍",
+        "scope": "指定生鮮雜貨商家",
+        "period": "~ 12/13",
+        "content": "十歲點日用複製優惠碼",
+        "platform": "ubereats",
+        "code": "十歲點日用",
+        "link": false,
+        "discount": "滿 $1,199 享 7 折 最高折 $400 限 Uber One 會員，需信用卡／簽帳金融卡支付"
       },
       {
         "section": "Uber Eats 會員優惠碼整理｜Uber One 專屬美食、生鮮與免費會籍",
@@ -214,9 +244,9 @@
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
         "scope": "外帶自取",
         "period": "12/9",
-        "content": "週三好點複製 優惠碼",
+        "content": "週三好點複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "週三好點",
         "link": false,
         "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
@@ -334,9 +364,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "彰化縣",
         "period": "2026/12/31",
-        "content": "十二好五複製 優惠碼",
+        "content": "十二好五複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "十二好五",
         "link": false,
         "discount": "滿 $149 享 5 折，最高折抵 $80 可用 4 次，美食外送／自取"
       },
@@ -447,8 +477,7 @@
         "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
-        "link": true,
-        "discount": "金門縣地區限定 序號留空，待官方公布後補上"
+        "link": true
       },
       {
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
@@ -464,9 +493,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "指定用戶（指定地區）",
         "period": "每週六（~ 12/26）",
-        "content": "週六雙費零複製 優惠碼",
+        "content": "週六雙費零複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "週六雙費零",
         "link": false,
         "discount": "滿 $149 享 $0 外送費和服務費 每週六 00:00~23:59，美食外送，可用 15 次，限指定用戶；指定地區：苗栗、彰化、南投、嘉義市及嘉義縣、雲林、屏東、宜蘭、基隆、花蓮、台東、澎湖、金門"
       },
@@ -522,13 +551,23 @@
       },
       {
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
-        "scope": "全用戶",
-        "period": "11/23 ~ 12/06",
-        "content": "狂歡省400複製優惠碼",
+        "scope": "好市多首購",
+        "period": "即日起 ~ 12/31",
+        "content": "就愛烤雞複製優惠碼",
         "platform": "ubereats",
-        "code": "狂歡省400",
+        "code": "就愛烤雞",
         "link": false,
-        "discount": "好市多滿 $2,888 享 9 折 最高折 $400 每帳戶限用 1 次，限信用卡／簽帳金融卡付款，數量有限、兌完為止"
+        "discount": "滿 $1,099 送柯克蘭美式大烤雞 好市多首購限定，享柯克蘭美式大烤雞 $0 折抵（價值 $243，須將烤雞加入購物車）；黑鑽卡消費另享 2% 回饋金；序號輸入後 30 天內有效，不接受現金支付"
+      },
+      {
+        "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
+        "scope": "好市多首購",
+        "period": "即日起 ~ 12/31",
+        "content": "幫你即時送複製優惠碼",
+        "platform": "ubereats",
+        "code": "幫你即時送",
+        "link": false,
+        "discount": "滿 $1,099 免外送費＋免服務費 好市多首購限定，每帳戶限用 1 次；序號輸入後 30 天內有效，限信用卡／簽帳金融卡支付，數量有限、用完為止"
       },
       {
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
@@ -562,11 +601,41 @@
       },
       {
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
-        "scope": "HOLA 和樂家居",
-        "period": "~ 12/31",
-        "content": "HOLA99複製 優惠碼",
+        "scope": "指定用戶",
+        "period": "12/01 ~ 12/31",
+        "content": "12月賺120複製優惠碼",
+        "platform": "ubereats",
+        "code": "12月賺120",
+        "link": false,
+        "discount": "好市多首購滿 $1,299 折 $120 每帳戶限用 1 次，限指定用戶；限信用卡／簽帳金融卡支付，數量有限、兌完為止"
+      },
+      {
+        "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
+        "scope": "指定用戶",
+        "period": "2027/01/10",
+        "content": "年末新朋友複製優惠碼",
+        "platform": "ubereats",
+        "code": "年末新朋友",
+        "link": false,
+        "discount": "優市滿 $399 折 $200 限收到此優惠者使用，轉發及轉售無效；滿額不含外送費、服務費及其他優惠折抵，限信用卡／簽帳金融卡支付，限台灣營運範圍"
+      },
+      {
+        "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
+        "scope": "指定用戶",
+        "period": "~ 12/14",
+        "content": "查看優惠前往查看優惠",
         "platform": "ubereats",
         "code": null,
+        "link": true,
+        "discount": "滿 $299 享 15% 折抵 最高折 $150 下一趟優先外送訂單限定，共 1 次；限台灣指定商家，不得與其他優惠併用，數量有限、兌完為止"
+      },
+      {
+        "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
+        "scope": "HOLA 和樂家居",
+        "period": "~ 12/31",
+        "content": "HOLA99複製優惠碼",
+        "platform": "ubereats",
+        "code": "HOLA99",
         "link": false,
         "discount": "HOLA 首購滿 $599 折 $100 限首次於 Uber Eats 訂購 HOLA 的用戶｜每人限用 1 次"
       },
@@ -578,10 +647,10 @@
         "platform": "ubereats",
         "code": null,
         "link": true,
-        "discount": "HOLA 滿 $1,000 折 $150 於 Uber Eats App 的 HOLA 商家單筆消費滿 $1,000 現折 $150｜數量有限、兌完為止"
+        "discount": "HOLA 滿 $1,000 折 $150 於 Uber Eats App 的 HOLA 商家單筆消費滿 $1,000 現折 $150｜數量有限，兌完為止"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "青花驕",
         "period": "11/26 ~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -591,7 +660,7 @@
         "discount": "驕心涼拌酸辣粉套餐 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "聚日式鍋物",
         "period": "11/26 ~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -601,7 +670,7 @@
         "discount": "和風昆布雪花豬肉鍋 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "石二鍋",
         "period": "11/26 ~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -611,7 +680,7 @@
         "discount": "招牌石頭鍋／原味涮涮鍋（指定低脂豬熟食款） 享 8 折"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "麥當勞",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -621,7 +690,7 @@
         "discount": "中薯 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "肯德基",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -631,7 +700,7 @@
         "discount": "中杯飲料 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "達美樂",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -641,7 +710,7 @@
         "discount": "全尺寸披薩 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "21PLUS風味館",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -651,7 +720,7 @@
         "discount": "香草烤雞茸玉米濃湯 原味小棒腿2入 雪豆腐布丁 時蔬雞汁飯配大飲 心型大雞塊2入 經典杏鮑菇 大薯霸 紫玉Q薯 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "日向咖啡",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -661,7 +730,7 @@
         "discount": "美式咖啡 SOE單品美式 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "樂法",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -671,7 +740,7 @@
         "discount": "林華泰梅子鐵觀音-冰 林華泰四季青茶-冰 蘋果蜂蜜綠茶-冰 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "黛黛茶 指定分店",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -681,7 +750,7 @@
         "discount": "白露青檸 百年仙草茶 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "初韻",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -691,7 +760,7 @@
         "discount": "荔枝烏龍凍凍 荔枝多多烏龍 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "西雅圖極品咖啡",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -701,7 +770,7 @@
         "discount": "原味紅茶 原味可頌 拿鐵 義大利美式咖啡 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "一番茶",
         "period": "贈完為止",
         "content": "查看優惠前往查看優惠",
@@ -711,7 +780,7 @@
         "discount": "香檸果茶-麝香紅 春烏龍 梔窨茉綠 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "可不可熟成茶行",
         "period": "~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -721,7 +790,7 @@
         "discount": "胭脂紅茶／熟成奶茶／春芽奶茶（指定飲品） 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "麥當勞",
         "period": "~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -731,7 +800,7 @@
         "discount": "大薯／可口可樂（中）／可口可樂 Zero（中）／雪碧 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "拿坡里（Uber One 會員）",
         "period": "~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -741,7 +810,7 @@
         "discount": "5 塊原味或義式炸雞 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "福勝亭（Uber One 會員）",
         "period": "~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -751,7 +820,7 @@
         "discount": "開運豬排套餐 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "三商炸雞（Uber One 會員）",
         "period": "~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -761,7 +830,7 @@
         "discount": "5 塊原味或義式炸雞 買 1 送 1"
       },
       {
-        "section": "Uber Eats 買一送一整理｜連鎖 餐廳指定品項優惠",
+        "section": "Uber Eats 買一送一整理｜連鎖餐廳指定品項優惠",
         "scope": "三商鮮五丼（Uber One 會員）",
         "period": "~ 12/15",
         "content": "查看優惠前往查看優惠",
