@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T10:53:25.702Z",
-  "updated": "2026-12-08 18:53",
+  "generatedAt": "2026-12-08T23:30:20.766Z",
+  "updated": "2026-12-09 07:30",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -63,29 +63,32 @@
       {
         "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
-        "period": "11/16 ~ 12/22",
-        "content": "十歲吃49複製優惠碼",
+        "period": "12/13",
+        "content": "慶祝點49複製優惠碼",
         "platform": "ubereats",
-        "code": "十歲吃49",
-        "link": false
+        "code": "慶祝點49",
+        "link": false,
+        "discount": "滿 $699 折 $49 指定美食外送／自取、限用 1 次、數量有限兌完為止"
       },
       {
         "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
-        "period": "11/16 ~ 12/22",
-        "content": "十歲吃79複製優惠碼",
+        "period": "12/13",
+        "content": "慶祝點79複製優惠碼",
         "platform": "ubereats",
-        "code": "十歲吃79",
-        "link": false
+        "code": "慶祝點79",
+        "link": false,
+        "discount": "滿 $699 折 $79 指定美食外送／自取、限用 1 次、數量有限兌完為止"
       },
       {
         "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
-        "period": "11/16 ~ 12/22",
-        "content": "十歲吃99複製優惠碼",
+        "period": "12/13",
+        "content": "慶祝點99複製優惠碼",
         "platform": "ubereats",
-        "code": "十歲吃99",
-        "link": false
+        "code": "慶祝點99",
+        "link": false,
+        "discount": "滿 $699 折 $99 指定美食外送／自取、限用 1 次、數量有限兌完為止"
       },
       {
         "section": "Uber Eats 會員優惠碼整理｜Uber One 專屬美食、生鮮與免費會籍",
@@ -209,6 +212,35 @@
       },
       {
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
+        "scope": "全用戶（LINE Pay）",
+        "period": "12/1 ~ 12/31",
+        "content": "LINE Pay 付款最高享 4 折輸入序號並以 LINE Pay 付款實際門檻、折扣與最高折抵以 Uber Eats App 橫幅公告為準；限指定美食外送／外帶店家，生鮮雜貨不適用；可與 Uber One 併用，不得與其他序號併用；數量有限，兌完為止",
+        "platform": "ubereats",
+        "code": "歲末好食複製 優惠碼",
+        "link": false
+      },
+      {
+        "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
+        "scope": "LINE Pay 用戶",
+        "period": "12/1 ~ 12/31",
+        "content": "平日用 LINE Pay 訂餐抽 LINE POINTS最高抽 LINE POINTS 300 點週一至週五於 Uber Eats 以 LINE Pay 付款，單月累計 5 筆、每筆實付滿 $199，得幸運轉轉樂機會 1 次；每帳號每月限 1 次，須於當月最後一日的當週週日 23:59 前開啟轉轉樂",
+        "platform": "ubereats",
+        "code": null,
+        "link": true,
+        "discount": "平日用 LINE Pay 訂餐抽 LINE POINTS 最高抽 LINE POINTS 300 點 週一至週五於 Uber Eats 以 LINE Pay 付款，單月累計 5 筆、每筆實付滿 $199，得幸運轉轉樂機會 1 次；每帳號每月限 1 次，須於當月最後一日的當週週日 23:59 前開啟轉轉樂"
+      },
+      {
+        "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
+        "scope": "Uber Eats 新用戶（LINE Pay）",
+        "period": "12/1 ~ 12/31",
+        "content": "新用戶首 2 次享 3 折單筆滿 $99，每筆最高折 $200限 Uber Eats 新用戶（首次註冊且未消費過），輸入序號並以 LINE Pay 付款；輸入後 14 天內有效；限指定美食外送／外帶店家，生鮮雜貨不適用；數量有限，贈完為止",
+        "platform": "ubereats",
+        "code": "年終驚喜",
+        "link": false,
+        "discount": "新用戶首 2 次享 3 折 單筆滿 $99，每筆最高折 $200 限 Uber Eats 新用戶（首次註冊且未消費過），輸入序號並以 LINE Pay 付款；輸入後 14 天內有效；限指定美食外送／外帶店家，生鮮雜貨不適用；數量有限，贈完為止"
+      },
+      {
+        "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
         "scope": "王品指定鍋物品牌",
         "period": "11/26 ~ 12/15",
         "content": "查看優惠前往查看優惠",
@@ -231,9 +263,9 @@
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
         "scope": "指定用戶",
         "period": "~ 12/15",
-        "content": "冬補六折複製 優惠碼",
+        "content": "冬補六折複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "冬補六折",
         "link": false,
         "discount": "滿 $199 享 6 折 最高折抵 $100 限用 1 次，限指定用戶；酒類等管制商品可能不符合資格，數量有限、兌完為止"
       },
@@ -241,9 +273,9 @@
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
         "scope": "外帶自取",
         "period": "12/9",
-        "content": "週三好點複製優惠碼",
+        "content": "週三好點複製 優惠碼",
         "platform": "ubereats",
-        "code": "週三好點",
+        "code": null,
         "link": false,
         "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
@@ -361,9 +393,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "彰化縣",
         "period": "2026/12/31",
-        "content": "十二好五複製優惠碼",
+        "content": "十二好五複製 優惠碼",
         "platform": "ubereats",
-        "code": "十二好五",
+        "code": null,
         "link": false,
         "discount": "滿 $149 享 5 折，最高折抵 $80 可用 4 次，美食外送／自取"
       },
@@ -481,9 +513,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "指定用戶（指定地區）",
         "period": "每週二（~ 12/29）",
-        "content": "週二雙費零複製 優惠碼",
+        "content": "週二雙費零複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "週二雙費零",
         "link": false,
         "discount": "滿 $149 享 $0 外送費和服務費 每週二 00:00~23:59，美食外送，可用 15 次，限指定用戶；指定地區：苗栗、彰化、南投、嘉義市及嘉義縣、雲林、屏東、宜蘭、基隆、花蓮、台東、澎湖、金門"
       },
@@ -491,9 +523,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "指定用戶（指定地區）",
         "period": "每週六（~ 12/26）",
-        "content": "週六雙費零複製優惠碼",
+        "content": "週六雙費零複製 優惠碼",
         "platform": "ubereats",
-        "code": "週六雙費零",
+        "code": null,
         "link": false,
         "discount": "滿 $149 享 $0 外送費和服務費 每週六 00:00~23:59，美食外送，可用 15 次，限指定用戶；指定地區：苗栗、彰化、南投、嘉義市及嘉義縣、雲林、屏東、宜蘭、基隆、花蓮、台東、澎湖、金門"
       },
@@ -561,9 +593,9 @@
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
         "scope": "好市多首購",
         "period": "即日起 ~ 12/31",
-        "content": "幫你即時送複製 優惠碼",
+        "content": "幫你即時送複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "幫你即時送",
         "link": false,
         "discount": "滿 $1,099 免外送費＋免服務費 好市多首購限定，每帳戶限用 1 次；序號輸入後 30 天內有效，限信用卡／簽帳金融卡支付，數量有限、用完為止"
       },
@@ -571,9 +603,9 @@
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
         "scope": "好市多首購",
         "period": "以 App 公告為準",
-        "content": "十週年220複製優惠碼",
+        "content": "十週年220複製 優惠碼",
         "platform": "ubereats",
-        "code": "十週年220",
+        "code": null,
         "link": false,
         "discount": "滿 $1,099 折抵 $220 好市多首購限定，第一次在 Uber Eats 點好市多輸入序號使用"
       },
