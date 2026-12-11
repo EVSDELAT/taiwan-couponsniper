@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:01:50.863Z",
-  "updated": "2026-12-11 02:01",
+  "generatedAt": "2026-12-11T09:11:56.058Z",
+  "updated": "2026-12-11 17:11",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
   },
   "errors": [],
   "ubereats": {
-    "month": "2026 年 12 月",
+    "month": "Uber Eats 優惠碼 2026 年 12 月｜新戶首兩單、Uber One 與自取優惠 2026 年 12 月",
     "coupons": [
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "2026/12/20",
         "content": "十歲啦複製優惠碼",
@@ -21,7 +21,7 @@
         "discount": "週週抽機票、iPhone 輸入序號（無須實際使用）後，於當週完成指定訂單任務（美食外送／外帶／生鮮雜貨訂單或 Uber 乘車行程）解鎖抽獎資格，每週最多累積 7 次機會；週週抽日本東京單人來回機票、iPhone 18 Pro Max（輪週）"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "12/07 ~ 12/13",
         "content": "慶生開搶複製優惠碼",
@@ -31,7 +31,7 @@
         "discount": "最低 1 折起 週一早上 10:00 開搶｜數量有限，兌完為止"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/20",
         "content": "UE十歲複製優惠碼",
@@ -41,7 +41,7 @@
         "discount": "滿 $399 享 85 折 最高折抵 $90 活動餐廳精選品項適用"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/20",
         "content": "UE慶生複製優惠碼",
@@ -51,7 +51,7 @@
         "discount": "滿 $399 享 8 折 最高折抵 $100 可用 2 次"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "11/16 ~ 12/20",
         "content": "UE生快複製優惠碼",
@@ -61,7 +61,7 @@
         "discount": "滿 $450 享 8 折 最高折抵 $100 可用 2 次"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "12/13",
         "content": "慶祝點49複製優惠碼",
@@ -71,7 +71,7 @@
         "discount": "滿 $699 折 $49 指定美食外送／自取、限用 1 次、數量有限兌完為止"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "12/13",
         "content": "慶祝點79複製優惠碼",
@@ -81,7 +81,7 @@
         "discount": "滿 $699 折 $79 指定美食外送／自取、限用 1 次、數量有限兌完為止"
       },
       {
-        "section": "Uber Eats 十週年 優惠碼整理｜滿額折扣、週週抽獎一次看",
+        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
         "scope": "全用戶",
         "period": "12/13",
         "content": "慶祝點99複製優惠碼",
@@ -114,9 +114,9 @@
         "section": "Uber Eats 會員優惠碼整理｜Uber One 專屬美食、生鮮與免費會籍",
         "scope": "全聯",
         "period": "~ 12/13",
-        "content": "十歲點全聯複製 優惠碼",
+        "content": "十歲點全聯複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "十歲點全聯",
         "link": false,
         "discount": "全聯滿 $1,500 享 7 折 最高折 $500 需信用卡／簽帳金融卡支付"
       },
@@ -216,8 +216,9 @@
         "period": "12/1 ~ 12/31",
         "content": "LINE Pay 付款最高享 4 折輸入序號並以 LINE Pay 付款實際門檻、折扣與最高折抵以 Uber Eats App 橫幅公告為準；限指定美食外送／外帶店家，生鮮雜貨不適用；可與 Uber One 併用，不得與其他序號併用；數量有限，兌完為止",
         "platform": "ubereats",
-        "code": "歲末好食複製 優惠碼",
-        "link": false
+        "code": "歲末好食",
+        "link": false,
+        "discount": "LINE Pay 付款最高享 4 折 輸入序號並以 LINE Pay 付款 實際門檻、折扣與最高折抵以 Uber Eats App 橫幅公告為準；限指定美食外送／外帶店家，生鮮雜貨不適用；可與 Uber One 併用，不得與其他序號併用；數量有限，兌完為止"
       },
       {
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
@@ -273,9 +274,9 @@
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
         "scope": "外帶自取",
         "period": "12/16",
-        "content": "週三好取複製 優惠碼",
+        "content": "週三好取複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "週三好取",
         "link": false,
         "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
@@ -302,7 +303,7 @@
       {
         "section": "Uber Eats 美食優惠碼整理｜外送、自取與指定用戶折扣",
         "scope": "台新新戶",
-        "period": "~ 12/31",
+        "period": "至 2027/12/31",
         "content": "TSIB複製優惠碼",
         "platform": "ubereats",
         "code": "TSIB",
@@ -393,9 +394,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "南投縣",
         "period": "2026/12/31",
-        "content": "十二吃五複製 優惠碼",
+        "content": "十二吃五複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "十二吃五",
         "link": false,
         "discount": "滿 $149 享 5 折，最高折抵 $80 可用 4 次，美食外送／自取"
       },
@@ -523,9 +524,9 @@
         "section": "Uber Eats 地區限定優惠碼整理｜各縣市序號、雙費零一次看",
         "scope": "青少年用戶",
         "period": "2026/12/31",
-        "content": "青春享點複製 優惠碼",
+        "content": "青春享點複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "青春享點",
         "link": false,
         "discount": "滿 $99 享 4 折，最高折抵 $150 可用 2 次"
       },
@@ -623,9 +624,9 @@
         "section": "Uber Eats 生鮮優惠碼整理｜優市、超市與量販折扣",
         "scope": "指定用戶",
         "period": "12/01 ~ 12/31",
-        "content": "12月賺120複製 優惠碼",
+        "content": "12月賺120複製優惠碼",
         "platform": "ubereats",
-        "code": null,
+        "code": "12月賺120",
         "link": false,
         "discount": "好市多首購滿 $1,299 折 $120 每帳戶限用 1 次，限指定用戶；限信用卡／簽帳金融卡支付，數量有限、兌完為止"
       },
@@ -925,10 +926,10 @@
     ]
   },
   "foodpanda": {
-    "month": "2026 年 12 月",
+    "month": "foodpanda 優惠碼 2026 年 12 月｜新戶、pandapro、外帶自取與免運整理 2026 年 12 月",
     "coupons": [
       {
-        "section": "新用戶優惠碼",
+        "section": "foodpanda 優惠碼：新用戶、首購",
         "scope": "首購",
         "period": "期限未提供",
         "content": "foodpanda複製優惠碼",
@@ -938,7 +939,187 @@
         "discount": "美食外送 滿 $99 享 3 折 最高折抵 $200 生鮮雜貨 滿 $450 享 5 折 最高折抵 $250"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：訂閱優惠",
+        "scope": "指定用戶",
+        "period": "依官方公告",
+        "content": "join321複製優惠碼",
+        "platform": "foodpanda",
+        "code": "join321",
+        "link": false,
+        "discount": "pandapro 年費制 3 折 一年 $324 原價 $1,079｜平均每月 $27｜數量有限，兌完為止"
+      },
+      {
+        "section": "foodpanda 優惠碼：訂閱優惠",
+        "scope": "指定用戶",
+        "period": "用完為止",
+        "content": "JOIN6複製優惠碼",
+        "platform": "foodpanda",
+        "code": "JOIN6",
+        "link": false,
+        "discount": "pandapro 半年制 3 折 半年費 $195"
+      },
+      {
+        "section": "foodpanda 優惠碼：訂閱優惠",
+        "scope": "全用戶",
+        "period": "用完為止",
+        "content": "LOVE複製優惠碼",
+        "platform": "foodpanda",
+        "code": "LOVE",
+        "link": false,
+        "discount": "pandapro 年費制 7 折 續約享優惠"
+      },
+      {
+        "section": "foodpanda 優惠碼：訂閱優惠",
+        "scope": "全用戶",
+        "period": "依官方公告",
+        "content": "UPGRADE複製優惠碼",
+        "platform": "foodpanda",
+        "code": "UPGRADE",
+        "link": false,
+        "discount": "pandapro 半年制 7 折"
+      },
+      {
+        "section": "foodpanda 優惠碼：訂閱優惠",
+        "scope": "尚未訂閱之用戶",
+        "period": "用完為止",
+        "content": "查看優惠查看優惠",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true,
+        "discount": "pandapro 月費制方案免費"
+      },
+      {
+        "section": "foodpanda 優惠碼：訂閱優惠",
+        "scope": "尚未訂閱之用戶",
+        "period": "即日起 ~ 12/31",
+        "content": "查看優惠查看優惠",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true,
+        "discount": "訂閱半年制優惠價 $600 再送 $600 美食金｜每帳號限 1 次"
+      },
+      {
+        "section": "foodpanda 優惠碼：pandapro、訂閱會員",
+        "scope": "pandapro 會員",
+        "period": "12/1 ~ 2027/1/3",
+        "content": "年末叫外送複製優惠碼",
+        "platform": "foodpanda",
+        "code": "年末叫外送",
+        "link": false,
+        "discount": "滿 $299 享 85 折 最高折抵 $45 可用 1 次｜疊加店家優惠最高 68 折｜限線上付款"
+      },
+      {
+        "section": "foodpanda 優惠碼：美食外送、指定餐廳與品牌",
+        "scope": "指定餐廳",
+        "period": "12/1 ~ 12/15",
+        "content": "爽爽吃複製優惠碼",
+        "platform": "foodpanda",
+        "code": "爽爽吃",
+        "link": false,
+        "discount": "滿 $200 最高折 $160 滿 $360 現折 $110 滿 $260 現折 $80 滿 $200 折 $160 限指定用戶｜每人各限用 2 次｜每日數量有限，兌完為止"
+      },
+      {
+        "section": "foodpanda 優惠碼：美食外送、指定餐廳與品牌",
+        "scope": "星巴克指定專區",
+        "period": "12/1 ~ 12/31",
+        "content": "週二星享日複製優惠碼",
+        "platform": "foodpanda",
+        "code": "週二星享日",
+        "link": false,
+        "discount": "星巴克週二優惠 指定專區滿 $279 現折 $70 雙杯組：那堤 $182／巧克力可可碎片星冰樂 $195 起／醇濃抹茶那堤 $208"
+      },
+      {
+        "section": "foodpanda 優惠碼：美食外送、指定餐廳與品牌",
+        "scope": "CoCo 都可",
+        "period": "至 12/30",
+        "content": "查看優惠查看優惠",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true,
+        "discount": "CoCo 都可指定品項買 1 送 1 粉角奶茶、日式焙茶、日焙珍珠奶茶、葡萄柚果粒茶（大杯、同品項）"
+      },
+      {
+        "section": "foodpanda 優惠碼：美食外送、指定餐廳與品牌",
+        "scope": "星巴克",
+        "period": "12/16 ~ 12/25",
+        "content": "查看優惠查看優惠",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true,
+        "discount": "星巴克聖誕節慶飲品第二杯半價 薄荷風味摩卡、太妃核果風味那堤、焦糖奶香星享那堤，點購兩杯大杯以上第二杯半價"
+      },
+      {
+        "section": "foodpanda 優惠碼：美食外送、指定餐廳與品牌",
+        "scope": "必勝客",
+        "period": "12/16 ~ 12/30",
+        "content": "年末叫必勝客複製優惠碼",
+        "platform": "foodpanda",
+        "code": "年末叫必勝客",
+        "link": false,
+        "discount": "必勝客滿 $399 享 55 折起"
+      },
+      {
+        "section": "foodpanda 優惠碼：地區限定・指定帳號",
+        "scope": "嘉義、彰化、屏東｜指定 pandapro 會員",
+        "period": "12/9 ~ 12/31",
+        "content": "年末加菜囉複製優惠碼",
+        "platform": "foodpanda",
+        "code": "年末加菜囉",
+        "link": false,
+        "discount": "滿 $250 享 8 折 最高折抵 $50 限指定店家與品項的美食外送，不適用自取｜新舊客皆可能符合資格，每帳號限用 1 次｜資格以 App 券面為準"
+      },
+      {
+        "section": "foodpanda 優惠碼：pandapro 會員限定",
+        "scope": "pandapro 指定會員",
+        "period": "12/10 ~ 12/16 23:59",
+        "content": "拉亞請你吃複製優惠碼",
+        "platform": "foodpanda",
+        "code": "拉亞請你吃",
+        "link": false,
+        "discount": "拉亞漢堡手標泰奶生甜甜圈 $0 兌換 限 pandapro 指定門市自取｜同活動兌過手標泰奶豆漿者不可再換｜每帳號限 1 次、每日限量，包裝費不折抵"
+      },
+      {
+        "section": "foodpanda 優惠碼：pandapro 會員限定",
+        "scope": "pandapro 指定會員",
+        "period": "12/8 ~ 12/22",
+        "content": "義起請你吃複製優惠碼",
+        "platform": "foodpanda",
+        "code": "義起請你吃",
+        "link": false,
+        "discount": "NU PASTA 指定義大利麵免費兌換 外帶自取｜每人限 1 次、每日限量｜至 12/22 23:59"
+      },
+      {
+        "section": "foodpanda 優惠碼：pandapro 會員限定",
+        "scope": "pandapro 指定會員",
+        "period": "12/16 ~ 12/31",
+        "content": "吉野家請你吃複製優惠碼",
+        "platform": "foodpanda",
+        "code": "吉野家請你吃",
+        "link": false,
+        "discount": "吉野家指定牛丼免費兌換 外帶自取｜中份經典牛丼｜每人限 1 次、每日限量"
+      },
+      {
+        "section": "foodpanda 優惠碼：外帶自取優惠、滿額折扣",
+        "scope": "外帶自取",
+        "period": "12/1 ~ 12/31",
+        "content": "天天取天天爽複製優惠碼",
+        "platform": "foodpanda",
+        "code": "天天取天天爽",
+        "link": false,
+        "discount": "於指定店家滿 $360 現折 $110 於指定店家滿 $260 現折 $80"
+      },
+      {
+        "section": "foodpanda 優惠碼：外帶自取優惠、滿額折扣",
+        "scope": "外帶自取",
+        "period": "~ 12/31",
+        "content": "pu2612複製優惠碼",
+        "platform": "foodpanda",
+        "code": "pu2612",
+        "link": false,
+        "discount": "外帶自取滿 $100 享 5 折 最高折 $60 限用 1 次"
+      },
+      {
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "屈臣氏",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -948,7 +1129,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "康是美",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -958,7 +1139,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "大樹藥局",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -968,7 +1149,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "寵物公園",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -978,7 +1159,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "聖德科斯",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -988,7 +1169,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "小北百貨",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -998,7 +1179,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "楓康超市",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -1008,7 +1189,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "美廉社",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -1018,7 +1199,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "大全聯",
         "period": "12/1 ~ 2027/1/3",
         "content": "年末買生鮮複製優惠碼",
@@ -1028,7 +1209,7 @@
         "discount": "滿 $849 享 88 折 最高折抵 $120 可用 1 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "全聯福利中心",
         "period": "12/1 ~ 2027/1/3",
         "content": "週末買全聯複製優惠碼",
@@ -1038,7 +1219,7 @@
         "discount": "滿 $1,099 享 92 折 最高折抵 $90 可用 2 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "全聯福利中心",
         "period": "12/1 ~ 2027/1/3",
         "content": "週末買全聯複製優惠碼",
@@ -1048,17 +1229,17 @@
         "discount": "滿 $1,099 享 92 折 最高折抵 $90 可用 2 次"
       },
       {
-        "section": "pandapro 訂閱優惠碼",
+        "section": "foodpanda 優惠碼：生鮮雜貨",
         "scope": "全聯福利中心",
         "period": "12/1 ~ 2027/1/3",
-        "content": "週日買全聯複製 優惠碼",
+        "content": "週日買全聯複製優惠碼",
         "platform": "foodpanda",
-        "code": null,
+        "code": "週日買全聯",
         "link": false,
         "discount": "滿 $899 享 10% 胖達幣回饋 最高回饋 100 胖達幣 可用 2 次｜回饋存入 pandapay 後效期 3 天"
       },
       {
-        "section": "pandago 即時快遞 優惠碼",
+        "section": "foodpanda 優惠碼：即時快遞",
         "scope": "首次使用",
         "period": "期限未提供",
         "content": "快送複製優惠碼",
@@ -1068,17 +1249,107 @@
         "discount": "運費 5 折 最高折抵 $80"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "",
+        "content": "首次訂閱免月費",
+        "platform": "foodpanda",
+        "code": "CORPTW",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "",
+        "content": "續訂 半年 5折",
+        "platform": "foodpanda",
+        "code": "corPro5",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "企業、學生新客",
+        "period": "",
+        "content": "滿 $299 享 69 折可用２次",
+        "platform": "foodpanda",
+        "code": "classmeal",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "早餐時段 6:00~11:00",
+        "content": "8 折 優惠",
+        "platform": "foodpanda",
+        "code": "公司吃早餐學校吃早餐",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "下午茶時段14:00~16:00",
+        "content": "8 折 優惠",
+        "platform": "foodpanda",
+        "code": "辦公室午茶學校下午茶",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "晚餐時段16:00~23:59",
+        "content": "8 折 優惠",
+        "platform": "foodpanda",
+        "code": "下班吃什麼下課吃什麼",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "",
+        "content": "滿 $499 享 79 折可用２次",
+        "platform": "foodpanda",
+        "code": "上課吃飽",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "",
+        "content": "滿$399 享 8 折最高折$100可用３次",
+        "platform": "foodpanda",
+        "code": "下課吃好",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "",
+        "content": "滿$499 享 9 折最高折$60可用３次",
+        "platform": "foodpanda",
+        "code": "下課吃好點",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：學生、企業用戶優惠",
+        "scope": "",
+        "period": "",
+        "content": "滿$299 現折 $100",
+        "platform": "foodpanda",
+        "code": "上班吃飽",
+        "link": false
+      },
+      {
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "中信 LINE Pay 卡友",
         "period": "12/1－12/31",
-        "content": "psctbce612複製 優惠碼",
+        "content": "psctbce612複製優惠碼",
         "platform": "foodpanda",
-        "code": null,
+        "code": "psctbce612",
         "link": false,
         "discount": "中國信託 LINE Pay 卡 早餐滿 $200 折 $15 每日 5:30－11:00｜每人每月 1 次｜每月限量 800 組"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "中信 LINE Pay 卡友",
         "period": "12/1－12/31",
         "content": "psctbc612複製優惠碼",
@@ -1088,7 +1359,7 @@
         "discount": "中國信託 LINE Pay 卡 滿 $260 折 $20 每人每月 1 次｜每月限量 1,400 組"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "指定新用戶",
         "period": "至 12/31",
         "content": "psctbclp26複製優惠碼",
@@ -1098,7 +1369,7 @@
         "discount": "中國信託 LINE Pay 卡新戶 首購最高折 $250 美食外送滿 $99 享 3 折、最高折 $200；生鮮雜貨滿 $300 享 3 折、最高折 $250，二擇一"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "中信聯名卡卡友",
         "period": "至 12/31",
         "content": "前往下單前往下單",
@@ -1108,7 +1379,7 @@
         "discount": "中信聯名卡 平台最高 5% 胖達幣 單筆滿 $288 最高 5%；未滿 $288 最高 2%｜加碼部分每月上限 200 胖達幣"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "CUBE 卡友",
         "period": "至 12/31",
         "content": "前往下單前往下單",
@@ -1118,7 +1389,7 @@
         "discount": "國泰世華 CUBE 卡 最高 3.3% 小樹點 消費前切換「樂饗購」權益｜Level 1 為 2%、Level 2 為 3%、Level 3 最高 3.3%"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "星展卡友",
         "period": "至 12/31",
         "content": "前往下單前往下單",
@@ -1128,7 +1399,7 @@
         "discount": "星展傳說對決聯名卡 最高 10% 現金積點 外送平台列入「生活補給」精選通路｜1% 基本回饋＋最高 9% 加碼｜加碼回饋設有每月上限"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "聯邦卡友",
         "period": "至 12/31",
         "content": "前往下單前往下單",
@@ -1138,7 +1409,7 @@
         "discount": "聯邦信用卡 登錄後筆筆 3% 刷卡金 每月 10 日 15:00 起開放登錄｜每月限量 6,000 名｜每戶每月最高回饋 $200"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "全體用戶",
         "period": "至 12/31",
         "content": "前往下單前往下單",
@@ -1148,7 +1419,7 @@
         "discount": "全支付付款 週五加碼 4% 全點 須先於全支付 App 完成活動登錄；foodpanda App 以全支付帳戶或連結銀行帳戶付款（信用卡不適用），天天回饋 1% 全點，週五（12/11、12/18、12/25）再加碼 4%、合計 5%，週五加碼每人每週上限 25 全點；回饋限量，贈完為止"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "玉山 Unicard 卡友",
         "period": "2026 年權益",
         "content": "前往下單前往下單",
@@ -1158,7 +1429,7 @@
         "discount": "玉山 Unicard 最高 4.5% e point 百大指定消費含外送平台｜簡單選最高 3%、任意選最高 3.5%、UP 選最高 4.5%"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "Richart 卡友",
         "period": "至 2027/3/31",
         "content": "前往下單前往下單",
@@ -1168,7 +1439,7 @@
         "discount": "台新 Richart 卡 「好饗刷」最高 3.3% 外送平台列入好饗刷指定通路｜需依 Richart Life App 切換權益"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "街口聯名卡卡友",
         "period": "至 12/31",
         "content": "前往下單前往下單",
@@ -1178,17 +1449,17 @@
         "discount": "台新街口聯名卡 最高 3.5% 街口幣 外送美食為精選通路｜實體卡、線上輸入卡號、LINE Pay、Apple Pay 等指定形式皆可"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "台新卡友",
         "period": "至 2027/12/31",
-        "content": "tsb2027複製 優惠碼",
+        "content": "tsb2027複製優惠碼",
         "platform": "foodpanda",
-        "code": null,
+        "code": "tsb2027",
         "link": false,
         "discount": "台新銀行卡友 pandapro 半年制 3 折 訂閱半年制折後 $195（原價 $650），每帳戶限用 1 次；經銀行活動頁另享一個月免費試用"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "台新新戶",
         "period": "依銀行公告",
         "content": "pstsb27複製優惠碼",
@@ -1198,7 +1469,7 @@
         "discount": "台新銀行新戶首購 美食／生鮮 3 折 美食外送／外帶自取滿 $99 享 3 折、最高折 $200；生鮮雜貨滿 $300 享 3 折、最高折 $250"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "台新卡友",
         "period": "~ 2027/12/31",
         "content": "pstsb27re複製優惠碼",
@@ -1208,7 +1479,7 @@
         "discount": "台新銀行舊戶回歸首購 美食 65 折 美食外送滿 $149 享 65 折、最高折 $100｜限量 10,000 組"
       },
       {
-        "section": "學生、企業用戶優惠",
+        "section": "foodpanda 優惠碼：信用卡與行動支付優惠",
         "scope": "玉山卡友",
         "period": "即日起 ~ 12/31",
         "content": "前往下單前往下單",
