@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:46:02.982Z",
-  "updated": "2026-12-17 09:46",
+  "generatedAt": "2026-12-17T09:42:33.283Z",
+  "updated": "2026-12-17 17:42",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -186,16 +186,6 @@
         "code": "十二吃點",
         "link": false,
         "discount": "LINE Pay 指定縣市滿額最低 3 折 限指定美食外送／自取，不適用生鮮；門檻與上限依實領券，輸碼後含當日共 14 天，不與其他代碼併用"
-      },
-      {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
-        "scope": "指定帳號・外帶自取",
-        "period": "12/16 當日",
-        "content": "週三好取複製優惠碼",
-        "platform": "ubereats",
-        "code": "週三好取",
-        "link": false,
-        "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
       {
         "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
@@ -828,6 +818,24 @@
       },
       {
         "section": "美食外送、外帶自取與地區限定",
+        "scope": "指定用戶・必勝客指定門市",
+        "period": "12/16 ~ 12/30",
+        "content": "美食外送必勝客外送滿 $399，55 折起限指定門市與指定用戶，折扣依領到的券面，數量有限，兌完為止。",
+        "platform": "foodpanda",
+        "code": "年末叫必勝客",
+        "link": false
+      },
+      {
+        "section": "美食外送、外帶自取與地區限定",
+        "scope": "指定用戶・必勝客指定門市",
+        "period": "12/16 ~ 12/30",
+        "content": "美食外送必勝客外送滿 $399，55 折起限指定門市與指定用戶，折扣依領到的券面，數量有限，兌完為止。",
+        "platform": "foodpanda",
+        "code": "↗",
+        "link": false
+      },
+      {
+        "section": "美食外送、外帶自取與地區限定",
         "scope": "星巴克指定專區",
         "period": "12/22、12/29（週二）",
         "content": "美食外送星巴克週二指定專區指定專區滿 $279 現折 $70限指定專區，確認結帳頁有扣 $70 再下單",
@@ -912,42 +920,6 @@
         "scope": "台新卡指定舊戶",
         "period": "~ 2027/12/31",
         "content": "舊戶回歸滿 $149 享 65 折，最高折 $100限長期未下單的指定帳號，回歸首筆美食外送綁台新卡付款。每帳戶一次，限量 10,000 組。",
-        "platform": "foodpanda",
-        "code": "↗",
-        "link": false
-      },
-      {
-        "section": "美食外送、外帶自取與地區限定",
-        "scope": "必勝客",
-        "period": "12/16 ~ 12/30",
-        "content": "美食外送必勝客滿 $399 享 55 折起",
-        "platform": "foodpanda",
-        "code": "年末叫必勝客",
-        "link": false
-      },
-      {
-        "section": "美食外送、外帶自取與地區限定",
-        "scope": "必勝客",
-        "period": "12/16 ~ 12/30",
-        "content": "美食外送必勝客滿 $399 享 55 折起",
-        "platform": "foodpanda",
-        "code": "↗",
-        "link": false
-      },
-      {
-        "section": "pandapro 訂閱與會員優惠",
-        "scope": "pandapro 指定會員",
-        "period": "12/10 ~ 12/16 23:59",
-        "content": "免費自取拉亞漢堡手標泰奶生甜甜圈 $0 兌換限 pandapro 指定門市自取｜同活動兌過手標泰奶豆漿者不可再換｜每帳號限 1 次、每日限量，包裝費不折抵",
-        "platform": "foodpanda",
-        "code": "拉亞請你吃",
-        "link": false
-      },
-      {
-        "section": "pandapro 訂閱與會員優惠",
-        "scope": "pandapro 指定會員",
-        "period": "12/10 ~ 12/16 23:59",
-        "content": "免費自取拉亞漢堡手標泰奶生甜甜圈 $0 兌換限 pandapro 指定門市自取｜同活動兌過手標泰奶豆漿者不可再換｜每帳號限 1 次、每日限量，包裝費不折抵",
         "platform": "foodpanda",
         "code": "↗",
         "link": false
