@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T14:57:46.992Z",
-  "updated": "2026-12-19 22:57",
+  "generatedAt": "2026-12-19T19:05:32.694Z",
+  "updated": "2026-12-20 03:05",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -148,7 +148,7 @@
         "discount": "中薯 買 1 送 1"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "全用戶（LINE Pay）",
         "period": "12/1 ~ 12/31",
         "content": "LINE Pay 付款最高享 4 折輸入序號並以 LINE Pay 付款實際門檻、折扣與最高折抵以 Uber Eats App 橫幅公告為準；限指定美食外送／外帶店家，生鮮雜貨不適用；可與 Uber One 併用，不得與其他序號併用；數量有限，兌完為止",
@@ -158,7 +158,7 @@
         "discount": "LINE Pay 付款最高享 4 折 輸入序號並以 LINE Pay 付款 實際門檻、折扣與最高折抵以 Uber Eats App 橫幅公告為準；限指定美食外送／外帶店家，生鮮雜貨不適用；可與 Uber One 併用，不得與其他序號併用；數量有限，兌完為止"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "LINE Pay 用戶",
         "period": "12/1 ~ 12/31",
         "content": "平日用 LINE Pay 訂餐抽 LINE POINTS最高抽 LINE POINTS 300 點週一至週五於 Uber Eats 以 LINE Pay 付款，單月累計 5 筆、每筆實付滿 $199，得幸運轉轉樂機會 1 次；每帳號每月限 1 次，須於當月最後一日的當週週日 23:59 前開啟轉轉樂",
@@ -168,7 +168,7 @@
         "discount": "平日用 LINE Pay 訂餐抽 LINE POINTS 最高抽 LINE POINTS 300 點 週一至週五於 Uber Eats 以 LINE Pay 付款，單月累計 5 筆、每筆實付滿 $199，得幸運轉轉樂機會 1 次；每帳號每月限 1 次，須於當月最後一日的當週週日 23:59 前開啟轉轉樂"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "Uber Eats 新用戶（LINE Pay）",
         "period": "12/1 ~ 12/31",
         "content": "新用戶首 2 次享 3 折單筆滿 $99，每筆最高折 $200限 Uber Eats 新用戶（首次註冊且未消費過），輸入序號並以 LINE Pay 付款；輸入後 14 天內有效；限指定美食外送／外帶店家，生鮮雜貨不適用；數量有限，贈完為止",
@@ -178,7 +178,7 @@
         "discount": "新用戶首 2 次享 3 折 單筆滿 $99，每筆最高折 $200 限 Uber Eats 新用戶（首次註冊且未消費過），輸入序號並以 LINE Pay 付款；輸入後 14 天內有效；限指定美食外送／外帶店家，生鮮雜貨不適用；數量有限，贈完為止"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "苗栗、彰化、南投、嘉義市／縣、雲林、台南、屏東、宜蘭",
         "period": "至 12/31 23:59 領取",
         "content": "十二吃點複製優惠碼",
@@ -188,7 +188,7 @@
         "discount": "LINE Pay 指定縣市滿額最低 3 折 限指定美食外送／自取，不適用生鮮；門檻與上限依實領券，輸碼後含當日共 14 天，不與其他代碼併用"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "指定帳號・外帶自取",
         "period": "12/23 當日",
         "content": "週三好省複製優惠碼",
@@ -198,7 +198,7 @@
         "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "指定帳號・外帶自取",
         "period": "12/30 當日",
         "content": "週三好搶複製優惠碼",
@@ -208,7 +208,7 @@
         "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "台新新戶",
         "period": "至 2027/12/31",
         "content": "TSIB複製優惠碼",
@@ -218,7 +218,7 @@
         "discount": "台新銀行新戶綁卡 2 次 5 折優惠 單筆滿 $80 享 5 折、每次最高折 $200；輸入序號後 14 天內用完，總限量 20 萬組"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "第一銀行卡友（新用戶）",
         "period": "領取至 2026/12/31",
         "content": "FCBUE複製優惠碼",
@@ -228,7 +228,7 @@
         "discount": "第一銀行卡友新用戶 2 次 5 折優惠 單筆滿 $80 享 5 折、每次最高折 $200；輸入序號後 14 天內使用"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "國泰世華信用卡新戶",
         "period": "領取至 2026/12/31",
         "content": "CUBE饗美食複製優惠碼",
@@ -238,7 +238,7 @@
         "discount": "國泰世華信用卡新戶｜前 2 筆享 3 折 指定美食外送／自取單筆滿 $99、每筆最高折 $200。需綁符合資格的國泰世華信用卡；不含商務卡、簽帳金融卡及 LINE Pay 等第三方支付。每人限領一組，輸碼後 14 天內有效，不適用生鮮雜貨或已折扣品項。 銀行活動辦法"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "指定用戶",
         "period": "9/1 ~ 12/31",
         "content": "朋友吃美食複製優惠碼",
@@ -248,7 +248,7 @@
         "discount": "抽滿額折抵 輸入後 14 天內使用完畢"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "苗栗、彰化、南投、嘉義市/縣、雲林、台南、屏東、宜蘭",
         "period": "9/1 ~ 12/31",
         "content": "朋友吃美食複製優惠碼",
@@ -258,7 +258,7 @@
         "discount": "抽滿額折抵 輸入後 14 天內使用完畢"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "彰化銀行Visa無限卡友、商旅御璽Fun心卡友",
         "period": "7/1 ~ 12/31",
         "content": "彰銀省隊友26複製優惠碼",
@@ -268,7 +268,7 @@
         "discount": "滿 $299 折抵 $50 可用 2 次，每月限量使用 333 組"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "指定用戶",
         "period": "~ 12/31",
         "content": "省吃七餐複製優惠碼",
@@ -278,7 +278,7 @@
         "discount": "滿 $100 享免運優惠 可用 7 次"
       },
       {
-        "section": "Uber Eats  優惠碼｜美食外送、外帶自取與指定帳號",
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "玉山卡友",
         "period": "用完為止",
         "content": "玉山限定優惠複製優惠碼",
@@ -1558,7 +1558,7 @@
         "section": "foodpanda 信用卡與行動支付優惠",
         "scope": "全體用戶",
         "period": "至 12/31",
-        "content": "行動支付全支付付款週五加碼 4% 全點須先於全支付 App 完成活動登錄；foodpanda App 以全支付帳戶或連結銀行帳戶付款（信用卡不適用），天天回饋 1% 全點，週五（12/18、12/25）再加碼 4%、合計 5%，週五加碼每人每週上限 25 全點；回饋限量，贈完為止",
+        "content": "行動支付全支付付款週五加碼 4% 全點須先於全支付 App 完成活動登錄；foodpanda App 以全支付帳戶或連結銀行帳戶付款（信用卡不適用），天天回饋 1% 全點，下一場 12/25（週五）再加碼 4%、合計 5%，週五加碼每人每週上限 25 全點；回饋限量，贈完為止",
         "platform": "foodpanda",
         "code": null,
         "link": true
