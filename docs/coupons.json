@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:31:17.711Z",
-  "updated": "2026-12-21 05:31",
+  "generatedAt": "2026-12-21T05:29:45.325Z",
+  "updated": "2026-12-21 13:29",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -10,63 +10,6 @@
   "ubereats": {
     "month": "Uber Eats 優惠碼 2026 年 12 月｜外送優惠、新戶與自取 2026 年 12 月",
     "coupons": [
-      {
-        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
-        "scope": "全用戶",
-        "period": "2026/12/20",
-        "content": "十歲啦複製優惠碼",
-        "platform": "ubereats",
-        "code": "十歲啦",
-        "link": false,
-        "discount": "週週抽機票、iPhone 輸入序號（無須實際使用）後，於當週完成指定訂單任務（美食外送／外帶／生鮮雜貨訂單或 Uber 乘車行程）解鎖抽獎資格，每週最多累積 7 次機會；週週抽日本東京單人來回機票、iPhone 18 Pro Max（輪週）"
-      },
-      {
-        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
-        "scope": "貪 10 小市民遊戲券・活動頁領取",
-        "period": "12/14–12/20 23:59",
-        "content": "年末吃99從 App 活動頁領券",
-        "platform": "ubereats",
-        "code": null,
-        "link": false
-      },
-      {
-        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
-        "scope": "貪 10 小市民遊戲券・活動頁領取",
-        "period": "12/14–12/20 23:59",
-        "content": "年末吃79從 App 活動頁領券",
-        "platform": "ubereats",
-        "code": null,
-        "link": false
-      },
-      {
-        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
-        "scope": "貪 10 小市民遊戲券・活動頁領取",
-        "period": "12/14–12/20 23:59",
-        "content": "年末吃49從 App 活動頁領券",
-        "platform": "ubereats",
-        "code": null,
-        "link": false
-      },
-      {
-        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
-        "scope": "台灣鹽酥雞",
-        "period": "12/14–12/20 23:59",
-        "content": "十歲吃台灣鹽酥雞複製優惠碼",
-        "platform": "ubereats",
-        "code": "十歲吃台灣鹽酥雞",
-        "link": false,
-        "discount": "滿 $450 享 8 折 最高折抵 $100 指定活動餐廳外送或自取，限用 1 次，數量有限、兌完為止。"
-      },
-      {
-        "section": "Uber Eats 十週年優惠碼整理｜滿額折扣、週週抽獎一次看",
-        "scope": "烤肉飯",
-        "period": "12/14–12/20 23:59",
-        "content": "十歲吃烤肉飯複製優惠碼",
-        "platform": "ubereats",
-        "code": "十歲吃烤肉飯",
-        "link": false,
-        "discount": "滿 $450 享 8 折 最高折抵 $100 指定活動餐廳外送或自取，限用 1 次，數量有限、兌完為止。"
-      },
       {
         "section": "Uber One 會員優惠｜外帶自取、生鮮與免費試用",
         "scope": "Uber One 會員",
@@ -666,15 +609,6 @@
         "code": null,
         "link": true,
         "discount": "香檸果茶-麝香紅 春烏龍 梔窨茉綠 買 1 送 1"
-      },
-      {
-        "section": "Uber Eats 信用卡優惠整理｜銀行回饋與行動支付加碼",
-        "scope": "",
-        "period": "",
-        "content": "最高 7.3% 小樹點",
-        "platform": "ubereats",
-        "code": null,
-        "link": false
       },
       {
         "section": "Uber Eats 信用卡優惠整理｜銀行回饋與行動支付加碼",
