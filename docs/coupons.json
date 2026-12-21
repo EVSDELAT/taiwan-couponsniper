@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:04:17.689Z",
-  "updated": "2026-12-21 23:04",
+  "generatedAt": "2026-12-21T22:36:14.789Z",
+  "updated": "2026-12-22 06:36",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -89,6 +89,26 @@
         "code": null,
         "link": true,
         "discount": "中薯 買 1 送 1"
+      },
+      {
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
+        "scope": "Uber One 會員",
+        "period": "依 App 券面",
+        "content": "年末加菜金複製優惠碼",
+        "platform": "ubereats",
+        "code": "年末加菜金",
+        "link": false,
+        "discount": "美食訂單滿 $399 享 85 折 限 Uber One 會員及活動適用店家。活動圖列出 21 世紀、炬日式烤肉飯、Q Burger、珍煮丹、萬華麻油雞、六星炸雞等；下單前確認結帳有折抵。"
+      },
+      {
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
+        "scope": "麥當勞指定套餐",
+        "period": "依 App 券面",
+        "content": "就要吃鮭魚堡複製優惠碼",
+        "platform": "ubereats",
+        "code": "就要吃鮭魚堡",
+        "link": false,
+        "discount": "麥當勞明太子鮭魚指定新品套餐 8 折起 限指定套餐，折數依品項與結帳顯示；不是所有鮭魚堡都打 8 折。"
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
