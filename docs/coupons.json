@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:36:14.789Z",
-  "updated": "2026-12-22 06:36",
+  "generatedAt": "2026-12-22T06:39:09.695Z",
+  "updated": "2026-12-22 14:39",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -89,6 +89,16 @@
         "code": null,
         "link": true,
         "discount": "中薯 買 1 送 1"
+      },
+      {
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
+        "scope": "指定地區・指定門市",
+        "period": "12/21～2027/1/10 23:59",
+        "content": "玩LIGU吃雞複製優惠碼",
+        "platform": "ubereats",
+        "code": "玩LIGU吃雞",
+        "link": false,
+        "discount": "胖老爹指定外送滿 $300 折 $100 胖老爹 × 嚦咕麻將聯名活動。依外送地址查活動門市與品項，數量有限；結帳顯示折 $100 再下單。不等於全台分店通用。"
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
