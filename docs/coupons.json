@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T22:59:58.117Z",
-  "updated": "2026-12-23 06:59",
+  "generatedAt": "2026-12-23T05:55:16.474Z",
+  "updated": "2026-12-23 13:55",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -92,6 +92,16 @@
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
+        "scope": "新用戶",
+        "period": "2027/1/1～1/31",
+        "content": "afftweats127複製優惠碼",
+        "platform": "ubereats",
+        "code": "afftweats127",
+        "link": false,
+        "discount": "2027 年 1 月新戶｜前 2 筆滿 $99 最高享 5 折 每筆最高折 NT$150；2027/1/1 起適用。"
+      },
+      {
+        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "指定地區・指定門市",
         "period": "12/21～2027/1/10 23:59",
         "content": "玩LIGU吃雞複製優惠碼",
@@ -103,12 +113,12 @@
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
         "scope": "Uber One 會員",
-        "period": "依 App 券面",
+        "period": "至 12/29 23:59",
         "content": "年末加菜金複製優惠碼",
         "platform": "ubereats",
         "code": "年末加菜金",
         "link": false,
-        "discount": "美食訂單滿 $399 享 85 折 限 Uber One 會員及活動適用店家。活動圖列出 21 世紀、炬日式烤肉飯、Q Burger、珍煮丹、萬華麻油雞、六星炸雞等；下單前確認結帳有折抵。"
+        "discount": "美食訂單滿 $399 享 85 折，最高折 $90 限指定 Uber One 帳號及活動適用店家，外送或自取，每帳號 1 次。活動圖列出 21 世紀、炬日式烤肉飯、Q Burger、珍煮丹、萬華麻油雞、六星炸雞等；下單前確認結帳有折抵。"
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
@@ -653,6 +663,15 @@
         "section": "Uber Eats 信用卡優惠整理｜銀行回饋與行動支付加碼",
         "scope": "",
         "period": "",
+        "content": "最高 3.5% 街口幣",
+        "platform": "ubereats",
+        "code": null,
+        "link": false
+      },
+      {
+        "section": "Uber Eats 信用卡優惠整理｜銀行回饋與行動支付加碼",
+        "scope": "",
+        "period": "",
         "content": "10% 現金積點",
         "platform": "ubereats",
         "code": null,
@@ -749,6 +768,42 @@
         "scope": "綁定台新信用卡或簽帳金融卡",
         "period": "至 2027/12/31",
         "content": "台新卡友｜平台首購 3 折外送或自取滿 $99，最高折 $200。生鮮滿 $300，最高折 $250。三擇一，每帳戶限一次，限量 10,000 組。",
+        "platform": "foodpanda",
+        "code": "↗",
+        "link": false
+      },
+      {
+        "section": "美食外送、外帶自取與地區限定",
+        "scope": "指定用戶・指定店家團購訂單",
+        "period": "至 12/31",
+        "content": "美食外送・團購揪團訂餐最高享 8 折3 人滿 $290 享 92 折4 人滿 $390 享 9 折5 人滿 $490 享 85 折8 人滿 $790 享 8 折各級距最高折 $500，每日限量，兌完為止。",
+        "platform": "foodpanda",
+        "code": "GROUPBUY",
+        "link": false
+      },
+      {
+        "section": "美食外送、外帶自取與地區限定",
+        "scope": "指定用戶・指定店家團購訂單",
+        "period": "至 12/31",
+        "content": "美食外送・團購揪團訂餐最高享 8 折3 人滿 $290 享 92 折4 人滿 $390 享 9 折5 人滿 $490 享 85 折8 人滿 $790 享 8 折各級距最高折 $500，每日限量，兌完為止。",
+        "platform": "foodpanda",
+        "code": "↗",
+        "link": false
+      },
+      {
+        "section": "美食外送、外帶自取與地區限定",
+        "scope": "新舊戶・指定帳號及門市",
+        "period": "12/23～2027/1/5",
+        "content": "美食外送漢堡王滿 $349 享 65 折，最高折 $150限「歲末狂歡 65 折爽吃」專區指定品項，數量有限，兌完為止；不適用外帶自取。",
+        "platform": "foodpanda",
+        "code": "年末吃漢堡王",
+        "link": false
+      },
+      {
+        "section": "美食外送、外帶自取與地區限定",
+        "scope": "新舊戶・指定帳號及門市",
+        "period": "12/23～2027/1/5",
+        "content": "美食外送漢堡王滿 $349 享 65 折，最高折 $150限「歲末狂歡 65 折爽吃」專區指定品項，數量有限，兌完為止；不適用外帶自取。",
         "platform": "foodpanda",
         "code": "↗",
         "link": false
@@ -890,24 +945,6 @@
       },
       {
         "section": "pandapro 訂閱與會員優惠",
-        "scope": "pandapro 指定會員",
-        "period": "12/8 ~ 12/22",
-        "content": "免費自取NU PASTA 指定義大利麵免費兌換外帶自取｜每人限 1 次、每日限量｜至 12/22 23:59",
-        "platform": "foodpanda",
-        "code": "義起請你吃",
-        "link": false
-      },
-      {
-        "section": "pandapro 訂閱與會員優惠",
-        "scope": "pandapro 指定會員",
-        "period": "12/8 ~ 12/22",
-        "content": "免費自取NU PASTA 指定義大利麵免費兌換外帶自取｜每人限 1 次、每日限量｜至 12/22 23:59",
-        "platform": "foodpanda",
-        "code": "↗",
-        "link": false
-      },
-      {
-        "section": "pandapro 訂閱與會員優惠",
         "scope": "pandapro 會員",
         "period": "12/1 ~ 2027/1/3",
         "content": "會員外送滿 $299 享 85 折最高折抵 $45可用 1 次｜疊加店家優惠最高 68 折｜限線上付款",
@@ -920,6 +957,24 @@
         "scope": "pandapro 會員",
         "period": "12/1 ~ 2027/1/3",
         "content": "會員外送滿 $299 享 85 折最高折抵 $45可用 1 次｜疊加店家優惠最高 68 折｜限線上付款",
+        "platform": "foodpanda",
+        "code": "↗",
+        "link": false
+      },
+      {
+        "section": "pandapro 訂閱與會員優惠",
+        "scope": "指定 pandapro 會員及門市",
+        "period": "12/23 11:00～12/30 23:59",
+        "content": "免費自取肯德基午茶小憩套餐 $0（原價 $191）原味蛋撻 1 顆、小薯 1 份、小杯無糖茉莉綠茶 1 杯。從「PRO 專屬：0 元自取專區」選餐，輸碼後免費兌換；每帳號限用一次、每日限量，包材費另計。",
+        "platform": "foodpanda",
+        "code": "肯德基請你吃",
+        "link": false
+      },
+      {
+        "section": "pandapro 訂閱與會員優惠",
+        "scope": "指定 pandapro 會員及門市",
+        "period": "12/23 11:00～12/30 23:59",
+        "content": "免費自取肯德基午茶小憩套餐 $0（原價 $191）原味蛋撻 1 顆、小薯 1 份、小杯無糖茉莉綠茶 1 杯。從「PRO 專屬：0 元自取專區」選餐，輸碼後免費兌換；每帳號限用一次、每日限量，包材費另計。",
         "platform": "foodpanda",
         "code": "↗",
         "link": false
@@ -1457,9 +1512,9 @@
       },
       {
         "section": "foodpanda 信用卡與行動支付優惠",
-        "scope": "中信聯名卡卡友",
-        "period": "至 12/31",
-        "content": "信用卡中信聯名卡平台最高 5% 胖達幣單筆滿 $288 最高 5%；未滿 $288 最高 2%｜加碼部分每月上限 200 胖達幣",
+        "scope": "中信 foodpanda 聯名卡友",
+        "period": "12/17–12/31",
+        "content": "信用卡中信 foodpanda 聯名卡平台消費 1% 胖達幣12/17 起暫停原 5%／2% 加碼。12/1–12/16 消費且於 12/23 前入帳，仍依原加碼規則回饋。銀行權益",
         "platform": "foodpanda",
         "code": null,
         "link": true
@@ -1494,8 +1549,8 @@
       {
         "section": "foodpanda 信用卡與行動支付優惠",
         "scope": "玉山 Unicard 卡友",
-        "period": "2026 年權益",
-        "content": "信用卡玉山 Unicard最高 4.5% e point百大指定消費含外送平台｜簡單選最高 3%、任意選最高 3.5%、UP 選最高 4.5%",
+        "period": "至 2027/6/30",
+        "content": "信用卡玉山 Unicard最高 4.5% e point百大指定消費含 foodpanda｜簡單選最高 3%、任意選最高 3.5%、UP 選最高 4.5%；基本 1% 須電子帳單及玉山帳戶自扣，UP 選須符合任務或訂閱條件。銀行權益",
         "platform": "foodpanda",
         "code": null,
         "link": true
@@ -1503,8 +1558,8 @@
       {
         "section": "foodpanda 信用卡與行動支付優惠",
         "scope": "街口聯名卡卡友",
-        "period": "至 12/31",
-        "content": "信用卡台新街口聯名卡最高 3.5% 街口幣外送美食為精選通路｜實體卡、線上輸入卡號、LINE Pay、Apple Pay 等指定形式皆可",
+        "period": "至 2027/6/30",
+        "content": "信用卡台新街口聯名卡最高 3.5% 街口幣外送美食為精選通路｜基本 1%＋加碼 2.5%，加碼每月合計上限 10,000 元街口幣；交易及回饋時須綁街口卡，TWQR 不適用加碼。銀行權益",
         "platform": "foodpanda",
         "code": null,
         "link": true
@@ -1512,8 +1567,8 @@
       {
         "section": "foodpanda 信用卡與行動支付優惠",
         "scope": "Richart 卡友",
-        "period": "至 2027/3/31",
-        "content": "信用卡台新 Richart 卡「好饗刷」最高 3.3%外送平台列入好饗刷指定通路｜需依 Richart Life App 切換權益",
+        "period": "至 2027/12/31",
+        "content": "信用卡台新 Richart 卡「好饗刷」最高 3.3%foodpanda 列入好饗刷指定通路｜須切換權益並符合 Level 2 資格，使用銀行指定付款方式",
         "platform": "foodpanda",
         "code": null,
         "link": true
