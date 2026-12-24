@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:24:26.144Z",
-  "updated": "2026-12-24 09:24",
+  "generatedAt": "2026-12-24T10:14:29.425Z",
+  "updated": "2026-12-24 18:14",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -169,16 +169,6 @@
         "code": "十二吃點",
         "link": false,
         "discount": "LINE Pay 指定縣市滿額最低 3 折 限指定美食外送／自取，不適用生鮮；門檻與上限依實領券，輸碼後含當日共 14 天，不與其他代碼併用"
-      },
-      {
-        "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
-        "scope": "指定帳號・外帶自取",
-        "period": "12/23 當日",
-        "content": "週三好省複製優惠碼",
-        "platform": "ubereats",
-        "code": "週三好省",
-        "link": false,
-        "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
@@ -856,7 +846,7 @@
       {
         "section": "美食外送、外帶自取與地區限定",
         "scope": "星巴克指定專區",
-        "period": "12/22、12/29（週二）",
+        "period": "12/29（週二）",
         "content": "美食外送星巴克週二指定專區指定專區滿 $279 現折 $70限指定專區，確認結帳頁有扣 $70 再下單",
         "platform": "foodpanda",
         "code": "週二星享日",
@@ -865,7 +855,7 @@
       {
         "section": "美食外送、外帶自取與地區限定",
         "scope": "星巴克指定專區",
-        "period": "12/22、12/29（週二）",
+        "period": "12/29（週二）",
         "content": "美食外送星巴克週二指定專區指定專區滿 $279 現折 $70限指定專區，確認結帳頁有扣 $70 再下單",
         "platform": "foodpanda",
         "code": "↗",
