@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:23:45.342Z",
-  "updated": "2026-12-25 18:23",
+  "generatedAt": "2026-12-25T18:41:04.668Z",
+  "updated": "2026-12-26 02:41",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -1557,7 +1557,7 @@
         "section": "foodpanda 信用卡與行動支付優惠",
         "scope": "全體用戶",
         "period": "至 12/31",
-        "content": "行動支付全支付付款週五加碼 4% 全點須先於全支付 App 完成活動登錄；foodpanda App 以全支付帳戶或連結銀行帳戶付款（信用卡不適用），天天回饋 1% 全點，12/25（週五）為本月最後一場加碼 4%、合計最高 5%，週五加碼每人每週上限 25 全點；回饋限量，贈完為止",
+        "content": "行動支付全支付付款天天 1% 全點須先於全支付 App 完成活動登錄；foodpanda App 以全支付帳戶或連結銀行帳戶付款（信用卡不適用）；回饋限量，贈完為止。12/25 週五加碼已結束。",
         "platform": "foodpanda",
         "code": null,
         "link": true
