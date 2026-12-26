@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T01:07:16.308Z",
-  "updated": "2026-12-26 09:07",
+  "generatedAt": "2026-12-26T09:50:33.576Z",
+  "updated": "2026-12-26 17:50",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -27,8 +27,7 @@
         "content": "初夏買優市複製優惠碼",
         "platform": "ubereats",
         "code": "初夏買優市",
-        "link": false,
-        "discount": "滿 $899 享 9 折 最高折抵 $150"
+        "link": false
       },
       {
         "section": "Uber One 會員優惠｜外帶自取、生鮮與免費試用",
@@ -680,6 +679,15 @@
         "scope": "",
         "period": "",
         "content": "3% 刷卡金",
+        "platform": "ubereats",
+        "code": null,
+        "link": false
+      },
+      {
+        "section": "Uber Eats 信用卡優惠整理｜銀行回饋與行動支付加碼",
+        "scope": "",
+        "period": "",
+        "content": "最高 1.5% 刷卡金",
         "platform": "ubereats",
         "code": null,
         "link": false
@@ -1504,6 +1512,51 @@
         "scope": "CUBE 卡友",
         "period": "至 12/31",
         "content": "信用卡國泰世華 CUBE 卡最高 3.3% 小樹點消費前切換「樂饗購」權益｜Level 1 為 2%、Level 2 為 3%、Level 3 最高 3.3%",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true
+      },
+      {
+        "section": "foodpanda 信用卡與行動支付優惠",
+        "scope": "指定首次綁卡用戶",
+        "period": "2026/12/1–2027/2/28",
+        "content": "信用卡國泰 CUBE Visa 首次綁卡美食外送滿 $299 自動折 $30每人限一次、每日限量；限首次綁定 CUBE Visa 信用卡，不含金融卡或商務卡，低消不含費用。銀行活動辦法",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true
+      },
+      {
+        "section": "foodpanda 信用卡與行動支付優惠",
+        "scope": "指定 pandapro 會員",
+        "period": "2026/12/1–2027/2/28",
+        "content": "銀行優惠碼國泰 CUBE Visa × pandapro美食外送滿 $299 折 $50限首次綁定 CUBE Visa 的指定 pandapro 會員；每人限一次、每日限量、指定店家；不含金融卡或商務卡，低消不含費用。銀行活動辦法",
+        "platform": "foodpanda",
+        "code": "CUBE請你吃",
+        "link": false
+      },
+      {
+        "section": "foodpanda 信用卡與行動支付優惠",
+        "scope": "指定 pandapro 會員",
+        "period": "2026/12/1–2027/2/28",
+        "content": "銀行優惠碼國泰 CUBE Visa × pandapro美食外送滿 $299 折 $50限首次綁定 CUBE Visa 的指定 pandapro 會員；每人限一次、每日限量、指定店家；不含金融卡或商務卡，低消不含費用。銀行活動辦法",
+        "platform": "foodpanda",
+        "code": "↗",
+        "link": false
+      },
+      {
+        "section": "foodpanda 信用卡與行動支付優惠",
+        "scope": "永豐 55688 聯名卡友",
+        "period": "2027/1/1–6/30",
+        "content": "信用卡永豐 55688 聯名卡最高 4% T Points一般 1%＋精選加碼 3%，每月加碼上限 200 點，須永豐帳戶自扣；限符合交易認列，次次月入點。銀行權益",
+        "platform": "foodpanda",
+        "code": null,
+        "link": true
+      },
+      {
+        "section": "foodpanda 信用卡與行動支付優惠",
+        "scope": "星璨卡友",
+        "period": "2027/1/1–12/31",
+        "content": "信用卡第一銀行星璨卡最高 1.5% 刷卡金基本 0.5%＋指定通路 1%，加碼每期上限 $500，當期帳單折抵；限一般消費，不含特店分期及 TWQR。銀行權益",
         "platform": "foodpanda",
         "code": null,
         "link": true
