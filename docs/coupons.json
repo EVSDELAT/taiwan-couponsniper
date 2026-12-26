@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T09:50:33.576Z",
-  "updated": "2026-12-26 17:50",
+  "generatedAt": "2026-12-26T17:38:41.025Z",
+  "updated": "2026-12-27 01:38",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -19,15 +19,6 @@
         "code": "十二來外帶",
         "link": false,
         "discount": "滿 $179 享 7 折 最高折抵 $60 外帶自取，可用 5 次，需綁定信用卡；數量有限、兌完為止"
-      },
-      {
-        "section": "Uber One 會員優惠｜外帶自取、生鮮與免費試用",
-        "scope": "優市",
-        "period": "6/12 ~ 12/25",
-        "content": "初夏買優市複製優惠碼",
-        "platform": "ubereats",
-        "code": "初夏買優市",
-        "link": false
       },
       {
         "section": "Uber One 會員優惠｜外帶自取、生鮮與免費試用",
