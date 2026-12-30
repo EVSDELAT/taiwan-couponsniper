@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:30:56.486Z",
-  "updated": "2026-12-30 07:30",
+  "generatedAt": "2026-12-30T06:12:33.016Z",
+  "updated": "2026-12-30 14:12",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -127,8 +127,7 @@
         "content": "年末加菜金複製優惠碼",
         "platform": "ubereats",
         "code": "年末加菜金",
-        "link": false,
-        "discount": "美食訂單滿 $399 享 85 折，最高折 $90 限指定 Uber One 帳號及活動適用店家，外送或自取，每帳號 1 次。活動圖列出 21 世紀、炬日式烤肉飯、Q Burger、珍煮丹、萬華麻油雞、六星炸雞等；下單前確認結帳有折抵。"
+        "link": false
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
@@ -417,8 +416,7 @@
         "content": "週二雙費零複製優惠碼",
         "platform": "ubereats",
         "code": "週二雙費零",
-        "link": false,
-        "discount": "滿 $149 享 $0 外送費和服務費 每週二 00:00~23:59，美食外送，可用 15 次，限指定用戶；指定地區：苗栗、彰化、南投、嘉義市及嘉義縣、雲林、屏東、宜蘭、基隆、花蓮、台東、澎湖、金門"
+        "link": false
       },
       {
         "section": "Uber Eats 優惠碼｜各縣市折扣、週二雙費 $0",
