@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:18:05.496Z",
-  "updated": "2026-12-31 05:18",
+  "generatedAt": "2026-12-31T06:11:07.924Z",
+  "updated": "2026-12-31 14:11",
   "sources": {
     "ubereats": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/ubereats-coupon.json",
     "foodpanda": "https://raw.githubusercontent.com/ridemountainpig/tasty-coupon/main/coupon-json/foodpanda-coupon.json"
@@ -167,7 +167,7 @@
         "platform": "ubereats",
         "code": "年終驚喜",
         "link": false,
-        "discount": "新用戶首 2 次享 3 折 單筆滿 $99，每筆最高折 $200 限 Uber Eats 新用戶（首次註冊且未消費過），輸入序號並以 LINE Pay 付款；輸入後 14 天內有效；限指定美食外送／外帶店家，生鮮雜貨不適用；數量有限，贈完為止"
+        "discount": "新用戶首 2 次享 3 折 單筆滿 $99，每筆最高折 $200 限 Uber Eats 新用戶（首次註冊且未消費過），12/31 23:59 前輸入序號，領後 14 天內有效；須綁定並直接用 LINE Pay 付款；限指定美食外送／外帶店家，生鮮雜貨不適用；數量有限，贈完為止"
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
@@ -196,8 +196,7 @@
         "content": "週三好搶複製優惠碼",
         "platform": "ubereats",
         "code": "週三好搶",
-        "link": false,
-        "discount": "外帶自取滿 $149 享 5 折 最高折抵 $80｜限用 1 次"
+        "link": false
       },
       {
         "section": "Uber Eats 優惠碼｜美食外送、外帶自取與指定帳號",
